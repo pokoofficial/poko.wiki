@@ -1,4 +1,3 @@
-# Welcome guys 
 
 Thanks for your interest in contacting us! We would love to hear from you. 
 
@@ -8,3 +7,5 @@ If you are a user of POKO app, thanks for using my app but if not please try sea
 Feel free to contact me via ptonygd@outlook.com for feedback or suggestion.
 
 ---
+
+# どうもありがとうございます。
